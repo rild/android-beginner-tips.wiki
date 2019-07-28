@@ -1,5 +1,3 @@
-Welcome to the android-beginner-tips wiki!
-
 #
 ## カウントアプリ
 
