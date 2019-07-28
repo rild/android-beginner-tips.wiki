@@ -14,7 +14,7 @@ public void plus(View v) {
 }
 ```
 
-### Before
+### After
 
 ```java:MainActivity.java
 public void plus(View v) {
