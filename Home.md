@@ -1,4 +1,22 @@
 #
+
+## 一般
+
+### 画面を移動させる
+
+<details><summary>Stage1ActivityからStage2Activityに移動する</summary><div>
+
+```Stage1Activity.java
+
+public void moveToNextStage(View v) {
+    Intent intent = new Intent(this, Stage2Activity.class);
+    startActivity(intent);
+}
+```
+
+</div></details>
+
+
 ## カウントアプリ
 
 <details><summary>10回カウントしたら色が変わるようにする</summary><div>
