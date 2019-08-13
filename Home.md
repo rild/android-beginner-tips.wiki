@@ -47,3 +47,13 @@ public void plus(View v) {
 
 </div></details>
 
+# markdown 備忘録
+
+要約
+
+```
+<details><summary></summary><div>
+
+</div></details>
+```
+
