@@ -57,3 +57,9 @@ public void plus(View v) {
 </div></details>
 ```
 
+
+色を変える
+
+```
+<span style="color: red; ">赤</span>
+```
