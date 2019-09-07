@@ -47,6 +47,55 @@ public void plus(View v) {
 
 </div></details>
 
+
+<details><summary>カウントアプリでメソッドを作って、使う</summary><div>
+
+onClick に設定するものも「自分で設定したメソッド」ではあるものの、自分で作って使うには初めは難しいので別のメソッドを作ってみる
+
+### int 型の引数を受け取って textView に表示させる
+
+```java:MainActivity.java
+public void displayNumber(int number) {
+    textView.setText(String.valueOf(number));
+}
+
+// setText の引数として int 型を渡すとエラーで落ちてしまう
+// そこで、 String.valueOf で int 型の値である number を String 型に変換する
+// String numberString = String.valueOf(number);
+
+```
+
+### String 型の引数を受け取って textView に表示させる
+
+```java:MainActivity.java
+public void displayMessage(String message) {
+    textView.setText(message);
+}
+
+// String 型の message は変換なしで setText の引数に設定できる
+```
+
+
+### int 型の引数を二つ受け取って、合計した値を textView に表示させる
+
+```java:MainActivity.java
+public void displayNumberSum(int number1, int number2) {
+    int numberSum = number1 + number2;
+    textView.setText(String.valueOf(numberSum));
+}
+```
+
+### int 型の引数を二つ受け取って、戻り値として返す
+
+```java:MainActivity.java
+public void displayNumberSum(int number1, int number2) {
+    int numberSum = number1 + number2;
+    return numberSum;
+}
+```
+
+</div></details>
+
 # markdown 備忘録
 
 要約
